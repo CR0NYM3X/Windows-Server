@@ -48,3 +48,19 @@
 - **Firewall**: Asegúrate de permitir estos puertos en el firewall del servidor y en la red.
 - **DNS**: Es **obligatorio** tener un DNS configurado correctamente para que AD funcione.
 - **Seguridad**: Si expones AD a internet, lo cual no se recomienda, debes reforzar la seguridad con firewalls, VPNs, y monitoreo constante.
+
+---
+
+## 🧩 **¿Qué es ADManager Plus?**
+
+**ADManager Plus** es una herramienta web desarrollada por **ManageEngine** para la **administración centralizada de Active Directory (AD)**.
+
+### 🔧 ¿Para qué sirve?
+- Crear, modificar y eliminar cuentas de usuario en AD de forma masiva.
+- Administrar propiedades de usuarios, grupos, equipos, Exchange y Terminal Services.
+- Generar informes detallados sobre usuarios inactivos, grupos, permisos, etc.
+- Delegar tareas administrativas sin dar acceso completo al AD.
+- Automatizar tareas repetitivas como creación de cuentas con plantillas.
+
+### 📌 Caso de uso típico:
+Un administrador de TI puede usar ADManager Plus para **crear 500 cuentas de usuario nuevas** importando datos desde un archivo CSV, asignarles permisos, y generar un reporte de auditoría, todo desde una interfaz web sin usar PowerShell
